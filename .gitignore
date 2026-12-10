@@ -1,0 +1,25 @@
+# --- the contest files -----------------------------------------------------
+# These are released with the problem statement, not ours to publish:
+# the two PDFs, their text extractions, and the practice night.
+question1.pdf
+question2.pdf
+question1.txt
+question2.txt
+question0.json
+
+# --- python ----------------------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# --- tests and tools -------------------------------------------------------
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- local and editor noise ------------------------------------------------
+.env
+.DS_Store
+.idea/
+.vscode/
